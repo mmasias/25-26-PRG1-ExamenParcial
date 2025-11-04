@@ -43,7 +43,6 @@ for (int hora =0 ; hora <24; hora++){
 ```
 
 ¿Qué observas en este código?
-
 ---
 
 ## Pregunta 3
@@ -75,7 +74,6 @@ System.out.println(BASE);
 ```
 
 ¿Qué observas en este código?
-
 ---
 
 ## Pregunta 5
@@ -93,9 +91,9 @@ public class Edificio {
 
 ¿Qué observas en este código?
 
----
-
-## Pregunta 6
+## Respuesta
+En este fragmento podemos obsevar que en el inicio abrimos dos corcheas y al terminar el proyecto terminamos con corcheas a un distinto nivel, las cuales al estar mal colocadas no cierran la corchea pincipal abierta en "public class Edificio{ ".
+Además " publlic class" es innecesario sería mas correcto utilizar solo "class"
 
 Archivo: `Edificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/4ef44509e8dbfe2d9cf69657c548d5aa338d2707/entregas/asierGarrastazu/reto-003/Edificio.java) (Reto 003, líneas 8-10)
 
@@ -106,9 +104,14 @@ final String VENATANA_ABIERTA_SIN_LUZ = "[º]";
 ```
 
 ¿Qué observas en este código?
+## Respuesta
+En este fragmento se declaran varias final String, el fallo de este fragmento viene a la hora de darlas nombre ya que un nombre correcto ayuda a identificar mejor el significado, por lo tanto unos mejores nombres serían:
 
----
-
+```java
+final String VENTANA_CERRADA = "[ ]";
+final String VENTANA_ABIERTA_CON_LUZ_ENCENDIDA = "[*]";
+final String VENATANA_ABIERTA_CON_LUZ_APAGADA = "[º]";
+```
 ## Pregunta 7
 
 Archivo: `Edificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/4ef44509e8dbfe2d9cf69657c548d5aa338d2707/entregas/asierGarrastazu/reto-003/Edificio.java) (Reto 003, líneas 26-32)
@@ -125,7 +128,8 @@ for (int planta=1 ; planta <=7; planta++) {
 
 ¿Qué observas en este código?
 
----
+## Respuesta 
+Este fragmento contiene un bloque de codigo dentro de otro, uno se oucupa de las dimensiones en plantas y el interior en columnas, sin embargo al terminar el bloque interno no se cerró la llave lo que significa que la función del "for" no termina.
 
 ## Pregunta 8
 
@@ -137,7 +141,9 @@ System.out.println(!abierta ? VENTANA_CERRADA: (encendido ? VENTANA_ABIERTA_CON_
 
 ¿Qué observas en este código?
 
----
+## Respuesta
+En este fragmento vemos la salida de dos operadores ternarios en el cual , si la ventana cerrada ejecuta la "final Sting" asociada a "VENTANA_CERRADA"y en caso contrarió pasa al siguiente operador ternario con la variable encendido, la variable se podria haber nombrado en femenino "encendida" ya que es la luz, pero tampoco es muy recalcable, y dependiendo del resultado de la variable ejecuta el "final String" indicado, si esta encendida "VENTANA_ABIERTA_CON_LUZ" que podría haber sido más adecuado nombrarla igual pero añadiendo "_ENCENDIDA" al final para que quede mas claro, y si esta la luz apagada ejecuta "VENATANA_ABIERTA_SIN_LUZ"
+
 
 ## Pregunta 9
 
@@ -151,4 +157,12 @@ for (int dia =1 ; dia <=30; dia++) {
 
 ¿Qué observas en este código?
 
+## Respuesta
+En este codigo se puede ver como se declaran dos variables en un formato boolean lo que nos dice que dichas variables nombradas anteriormnete son numeros decimales, y acto seguido se ejecuta un for el cual no tiene relación con dichas variables por lo que se debría dejar espacio entre ambos.
 
+```java
+boolean abierta;
+boolean encendida;
+
+for (int dia =1 ; dia <=30; dia++) {
+```
