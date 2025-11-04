@@ -165,7 +165,7 @@ System.out.println(dadoVampiro ? " y ha hecho al guerrero": "... pero fallo");
 ¿Qué observas en este código?
 
 ### Respuesta
-En el código se intenta utilizar un operador terniario dentro de la función `System.out.println()` para determinar que mensaje mostrarle al usuario. Sin embargo, estas practicas pueden ser confusas para otros colaboradores, sumado a esto, el uso de la variable `dadoVampiro` no es muy clara, ni tampoco su significado. Los mensajes determinados por el operador ternario tampoco dan clarididad al uso de la sentencia mostrada. Una alternativa al código anterior sería:
+En el código se intenta utilizar un operador ternario dentro de la función `System.out.println()` para determinar que mensaje mostrarle al usuario. Sin embargo, estas practicas pueden ser confusas para otros colaboradores, sumado a esto, el uso de la variable `dadoVampiro` no es muy clara, ni tampoco su significado. Los mensajes determinados por el operador ternario tampoco dan clarididad al uso de la sentencia mostrada. Una alternativa al código anterior sería:
 
 ```java
 boolean vampiroHaGolpeado = /*...*/;
