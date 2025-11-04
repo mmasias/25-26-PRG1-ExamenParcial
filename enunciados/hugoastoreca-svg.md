@@ -37,6 +37,8 @@ do {
 ```
 
 ¿Qué observas en este código?
+En este fragmemto de código puedo observar un comando do el cual el bloque de coódigo que tu escribas dentro del do solo los va a hacer con la condicio que tu le des, en este caso le esta dando de que la condición de que cuando un numero random sea menor a la porbabilidad de exito del guerrero, que esta definida mas arriba en el código, a la vida del vampiro le reste lo equivalente a el daño de la espada que esta identificado en la parte incial del código, y además imrpima  "El vampiro ha recibido", pero si ese numero no es menor que la probabilidad entoces imprime "El vampiro ha esquivado". Fuera del bloque de codigo del do, aparece un bucle while el cual da como condición que si no hay algun muerto haga lo que se defina dentro de su bucle, hasta que haya algun muerto y ahi se pararía el bucle while.
+
 
 ---
 
@@ -83,6 +85,7 @@ System.out.println("TECHO_BAJO");
 ```
 
 ¿Qué observas en este código?
+En este fragmento de código puedo observar como esta impriminedo el techo de un edificio que esta identificado en la parte inicial del código, y además como el techo tiene tres alturas lo tenemos que imprimir con el System.out.println( ), para que cuando termine de impirmir una parte del techo salte de linea y no lo imprima todo seguido.
 
 ---
 
@@ -98,6 +101,8 @@ if (columna == 3) {
 ```
 
 ¿Qué observas en este código?
+En este bloque de código puedo observar un bloque que código que esta dentro de un bucle for el cual nos dice cuantas veces hacerlo, dentro de este bucle nos enseña como se declara la variable abierta y como se declara la  variable encendida, y seguido podemos ver cuando imprimir un caso u otro en el que vemos que sale que si no esta abierta, imprimir la ventana cerrada ya declarada en la parte incial del código y después hace lo mismo con la variable encendida en la que dice que si esta encendida dibuje la ventana con luz y sino dibuje la ventana cerrada, en la siguientes lineas dentro de este bucle for hay un if en el que nos dice que si la columna es igual a tres, un doble igula para que sea igual a ese número, entomces si es igual a tres nos dibuja el separador en todas las repeticiones de el bucle for, que esta definido en incio del código.
+
 
 ---
 
@@ -114,6 +119,7 @@ System.out.println("TECHO_BAJO");
 
 ¿Qué observas en este código?
 
+
 ---
 
 ## Pregunta 7
@@ -126,7 +132,9 @@ Archivo: `Edificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1
 
 ¿Qué observas en este código?
 
----
+
+En este fragemnto de código, puedo observar que fuera de un bucle for se esta imprimiendo una variable que esta identificada en la parte incial del ejercicio que dibuja la base del edificio en este caso. Es te fragmento podía mejorarlo poniendolo mas ordenado en otra liena de coógi para que asi se vea mas límpio y no parezca que esta desordenado.
+
 
 ## Pregunta 8
 
@@ -140,6 +148,9 @@ System.out.println ( dias + "dias");
 ```
 
 ¿Qué observas en este código?
+En este fragmento de código puedo ver como esta imprimiendo en cuatro lineas de código, usando el System.out.println() para que cuando termine de imprimir lo que pones dentro del parentesis salte de linea automaticamente, esta imprimiendo en la primera los minutos, en la siguiente los segundos, en la siguiente las horas y en la última los días, todas ellas definidas mas arriba usando operaciones para poder asi convertir esa duración. Etse código lo mejoraría poniendo primero los días, despues las horas, despues los minutos y por último los segundos.
+
+
 
 ---
 
