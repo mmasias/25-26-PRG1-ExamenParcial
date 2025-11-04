@@ -86,7 +86,11 @@ final String SEPARADOR = ":[   ]:";
 
 ¿Qué observas en este código?
 
----
+RESPUESTA: No se especifica a qué hace referencia el separador. Sin contexto no se entiende, por lo que se puede entender que el nombre de la variable no es autoexplicativo y está mal. Una posible solución sería:
+
+```java
+final String SEPARADOR_ENTRE_PISOS = ":[   ]:";
+```
 
 ## Pregunta 5
 
