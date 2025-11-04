@@ -34,6 +34,7 @@ do {
 
 ¿Qué observas en este código?
 
+En este código se observa como se le asigna un valor a la probabilidad de golpe q previamente ya se le habia asignado a cada uno de los personajes, al vampiro y al guerrero, por lo cual la forma correcta de escribir este código seria eliminando la linea "double probabilidad = 0;" ya que en este caso no efectua nada dentro del código.
 ---
 
 ## Pregunta 2
@@ -66,6 +67,8 @@ int monedas1 = dineroDevuelto / 1;
 
 ¿Qué observas en este código?
 
+En este código se puede observar la calculadora de cambio, el error que hay aqui es que los números por los que se dividen son "números fantasmas o números falsos" ya que estos no se sabe de donde vienen y son números que no sabes ni su función ni utilidad; la forma correcta de hacer este código y de arreglarlo seria a cada uno de estos números fantasmas o invisibles agregarlos a una constante, es decir para cada número habria que hacer una constante de la siguiente manera: "final int DIVISION_200 = 200;" "final int DIVISION_100 = 100;" y así con cada uno de estos números.
+
 ---
 
 ## Pregunta 4
@@ -82,6 +85,16 @@ int dineroDevuelto = dineroEntregado - dineroPorPagar;
 
 ¿Qué observas en este código?
 
+En este código se observa como se le pide al usuario una cantidad de dinero que tiene que pagar y una cantidad de dinero que paga, lo que pasa es que las variantes estan nombradas de una forma que pueden llegar a confusión, ya que por una parte el nombre se asemeja y se podrian confundir, a parte de eso las dos supuestas variables no deberian ser variables, deberian ser constantes, ya que es un número que una vez escrito por el usuario no va a cambiar en ningun momento, lo que habria que hacer es cambiar el "int" por un "final int" y a su vez cambiar el estilo de escritura "camel case (dineroPorPagar)" por "screaming snake case (DINERO_POR_PAGAR)". En cambio la variable "dineroDevuelto" esta bien escrito por que mas adelante se va a operar con el y su valor cambiara a lo largo del código. Por lo cual la forma correcta de escribir este código seria cambiar los nombres de las variables, ahora constantes por unos que no sean mas confusos y pasarlos a constantes de la siguiente forma: 
+
+```java
+System.out.println("Cantidad de dinero que tienes que pagar: ");
+final int DINERO_QUE_TIENES_QUE_PAGAR = scanner.nextInt();
+System.out.println("Cantidad de dinero que entregas: ");
+final int DINERO_ENTREGADO = scanner.nextInt();
+int dineroDevuelto = DINERO_QUE_TIENES_QUE_PAGAR - DINERO_ENTREGADO;
+```
+De esta forma el código queda mas claro y bien hecho.
 ---
 
 ## Pregunta 5
@@ -94,6 +107,9 @@ Scanner scanner = new Scanner(System.in);
 ```
 
 ¿Qué observas en este código?
+
+En este código se observa un scanner para que el usuario pueda dar un valora a cada una de las constantes, y aunque de esa forma funcione esta mejor escrito de la siguiente manera:
+"Scanner scanner = new Scanner(System.in);"
 
 ---
 
@@ -121,6 +137,8 @@ dineroDevuelto = dineroDevuelto % 1;
 ```
 
 ¿Qué observas en este código?
+
+En este caso se obseva como se utiliza un operador aritmético de división y otro de resto de la división, en este caso no haria falta reiterar sobre la variable "dineroDevuelto" ya que las monedas de 1 dan la misma cantidad en la división y en  el resto; la forma correcta de hacer este código seria eliminando toda la última fila: "dineroDevuelto = dineroDevuelto % 1;"
 
 ---
 
