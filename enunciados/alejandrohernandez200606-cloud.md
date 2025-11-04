@@ -50,6 +50,10 @@ for (int p = 1; p <= 7; p++) {
 
 ¿Qué observas en este código?
 
+R/el bucle empieza en 1 en lugar de 0, esto es un error que puede causar que no se use una planta y surgan mas errores dentro de el codigo.
+
+correccion: for (int p = 0; p <= 7; p++) {
+
 ---
 
 ## Pregunta 3
@@ -65,6 +69,9 @@ else edificio[p][h] = luzEncendida ? "[º]" : "[*]";
 ```
 
 ¿Qué observas en este código?
+
+R/se utiliza una condicion para establecer el simbolo dependiendo de los estados de las ventanas, es correcto.
+hace buen uso de las condiciones para darle aleatoriedad.
 
 ---
 
@@ -85,6 +92,8 @@ if (energiaHeroe <= 0) {
 ```
 
 ¿Qué observas en este código?
+
+R/establece que si la vida del vampiro o heroe es menor o igual a 0 imprime un texto declarando el ganador de la batalla ya sea el vampiro o el heroe, tambien utiliza break para finalizar el bucle, esto es correcto ya que se declara correctamente el final del juego.
 
 ---
 
@@ -131,6 +140,8 @@ Integer plantaMantenimiento = null;
 
 ¿Qué observas en este código?
 
+R/ambas de las variables fueron declaradas como null si bien no es un error ya que podria ser el caso de que todavia no se le asigna un valor a estas variables, es importante asegurarse de que las variables no contengan valor null antes de usarlas.
+
 ---
 
 ## Pregunta 8
@@ -143,4 +154,4 @@ if (rayoColumna != null && hora == 1)
 
 ¿Qué observas en este código?
 
-
+R/es correcto ya que utiliza bien la condicion, revisa que rayo columna tengo valor y que sea la hora 1. 
