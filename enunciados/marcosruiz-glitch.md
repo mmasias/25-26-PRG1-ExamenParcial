@@ -119,6 +119,22 @@ do {
 
 ¿Qué observas en este código?
 
+Identificar: En este código podemos observar que el bloque "do" no esta cerrado con un { while, por lo que falta acabar el bucle do-while.
+Explicación: Siempre que se use un "do" sera necesario usar un "while" para cerrarlo.
+Código corregido:
+```java
+do {
+    if (Math.random() < PORCENTAJE_EXITO_GUERRERO) {
+        vidaVampiro = vidaVampiro - DAÑO_ESPADA;
+        System.out.println("¡El vampiro recibe la ostia!");
+    } else {
+        System.out.println("¡El vampiro esquiva la ostia!");
+    }
+
+    boolean vampiroVivo = vidaVampiro > 0;
+} while (vidaGuerrero > 0 && vidaVampiro > 0);
+```
+
 ---
 
 ## Pregunta 7
@@ -135,7 +151,15 @@ for (int dia = 0; dia < 7; dia++) {
 
 ¿Qué observas en este código?
 
----
+Identificar: Se usa "Boolean" en lugar de "boolean", es más correcto usar el "boolean" con b minuscula ya que es un "boolean" prmitivo usado únicamente para verdadero o falso
+y siempre tendrá un valor 
+Explicación: No es un error técnicamente, pero si potencialmente, ya que los objetos "Boolean" pueden contener null, y o es necesario puediendo usar un "boolean" primitivo solopara verdadero o falso
+Código Corregido:
+```java
+boolean abierta = false;
+boolean encendida = false;
+```
+--- 
 
 ## Pregunta 8
 
@@ -155,7 +179,23 @@ for (int columna = 1; columna <= 6; columna++) {
 ```
 
 ¿Qué observas en este código?
+identificar: se usa una expresión ternaria anidada(dos ternarias en una sola)
+Explicación:No hay un error como tal, pero si podemos observar una mal disposiión de los elementos , lo que puede influir en un error a la hora de la lectura del código
+Código corregido:
+```java
+String ventana;
 
+if (!abierta) {
+    ventana = VENTANA_CERRADA;
+} else if (encendida) {
+    ventana = VENTANA_ABIERTA_CON_LUZ;
+} else {
+    ventana = VENTANA_ABIERTA_SIN_LUZ;
+}
+
+System.out.print(ventana);
+
+```
 ---
 
 ## Pregunta 9
@@ -183,6 +223,24 @@ algunMuerto = !guerreroVivo || !vampiroVivo;
 
 ¿Qué observas en este código?
 
+Identificar: la variable de "VampiroVivo se evalua antes de la pelea pero no se actualiza despues del turno del guerrero de atacar.
+Explicación: Esto puede producir una incoherencia en el ejercicio ya que si el vampiro muere en el turno anterior VampiroVivio seguira siendo True ya que no se ha recalculado, al final cuando se calcula AlgunMuerto se usa el valor de VampiroVivo desactualizado.
+Código corregido:
+boolean vampiroVivo = vidaVampiro > 0;
+
+```java if (vampiroVivo) {
+    if (Math.random() < PORCENTAJE_EXITO_VAMPIRO) {
+        vidaGuerrero -= MORDIDA;
+        System.out.println("¡El guerrero recibe la ostia!");
+    } else {
+        System.out.println("¡El guerrero esquiva la ostia!");
+    }
+}
+
+vampiroVivo = vidaVampiro > 0; 
+boolean guerreroVivo = vidaGuerrero > 0;
+algunMuerto = !guerreroVivo || !vampiroVivo;
+```
 ---
 
 ## Pregunta 10
@@ -198,4 +256,22 @@ algunMuerto = !guerreroVivo || !vampiroVivo;
 ```
 
 ¿Qué observas en este código?
+Identificar: La variable de VampiroVivo no se declara en este fragmento, por lo que podria haber un error de variable no reconocida(en caso de no estar declarada fuera del bucle).
+Explicación: VampiroVivo no está definido al evaluar el "While(!algunmuerto) por lo cual el programa no compila.
+Código corregido:
+```java
+
+boolean vampiroVivo;
+boolean guerreroVivo;
+boolean algunMuerto;
+
+do {
+
+    vampiroVivo = vidaVampiro > 0;
+    guerreroVivo = vidaGuerrero > 0;
+    algunMuerto = !guerreroVivo || !vampiroVivo;
+
+    System.out.println("vidaGuerrero [" + vidaGuerrero + "] / vidaVampiro [" + vidaVampiro + "]");
+} while (!algunMuerto);
+```
 
