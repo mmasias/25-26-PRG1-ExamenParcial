@@ -34,7 +34,15 @@ for (int day = 0; day <= 6; day = day + 1) {
 
 ¿Qué observas en este código?
 
----
+Dos ciclos 'for' que establecen, por primera parte, un ciclo repetido siete veces (imitando días) y, por otra parte, otro ciclo repetido veintitres veces (imitando las 24 horas de un día). Se pueden ver varios error al establecer ambos ciclos, se ve una sobrecomplicación al establecer cambiar el paso por el que se repite el ciclo hasta alcanzar la cifra deseada, también se puede observar una sobrecomplicación al establecer el número de veces que se debe repetir el ciclo.
+
+```java
+for (int day = 0; day < 7; day++) {
+    for (int hour = 0; hour < 24; hour++) {
+        // ...
+    }
+}
+```
 
 ## Pregunta 2
 
@@ -103,8 +111,19 @@ final String separator = " _ __ ";
 
 ¿Qué observas en este código?
 
----
+Se establece una variable tipo 'final String' como un separador para separar el edificio del número de la planta que está intentando mostrar respectivamente. No hace uso de la nomenclatura adecuada para denominar una variable de ese tipo (un ejemplo sería 'WINDOW_SEPARATOR'). Aunque, en verdad, esa variable no es necesaria para nada, simplemente se puede incluir ese separador como texto puro al renderizar el edificio, se simplificaría bastante.
 
+```java
+if (chanceLight < 0.60) {
+    if (width == 2) {
+        System.out.print("[*]");
+    } else if (width == 5) {
+        System.out.print("[*]:" + " _ __ P" + realHeight);
+    } else {
+        System.out.print("[*]:");
+    }
+}
+```
 ## Pregunta 6
 
 Archivo: `changeCalculator.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/256bd224386dfdcf63c87c9f57affdb807614668/entregas/bay%C3%B3nMateo/changeCalculator.java) (Reto 001)
@@ -116,7 +135,14 @@ public class changeCalculator {
 
 **¿Qué error hay en la declaración de la clase? Corrígelo.**
 
----
+Si de verdad me he equivocado en esto, me voy a sentir muy avergonzado, no sé si es un error que he tenido en el ejercicio. Simplemete faltan llaves para cerrar la clase y el main.
+
+```java
+public class changeCalculator {
+    public static void main(String[] args) {
+        }
+}
+```
 
 ## Pregunta 7
 
@@ -136,7 +162,7 @@ String enter4 = scanner.nextLine();
 
 **¿Qué error hay con las variables declaradas? Propón una solución.**
 
----
+Estaba muy orgulloso de esta parte. No estoy completamente seguro de que haya nada mal, mi intención simplemente era añadir un poco de inmersión, soltar todas esas líneas a la vez me parecía poco atmosférico y me pareció buena idea implementar una manera en la cual el usuario pueda leer el texto a su propio ritmo. Es posible que haya usado una nomenclatura equivocada con las variables. Podría haber usado un bocle para ahorrar líneas de código.
 
 ## Pregunta 8
 
@@ -156,7 +182,19 @@ final String separator = " _ __ ";
 
 **Analiza este código. ¿Qué errores encuentras?**
 
----
+No es necesario establecer una variable para cada línea que se quiera renderizar, se pueden incluir en una sola variable, simplificando el código. También, como he mencionado previamente, la variable "separator" no solo tiene la nomenclatura incorrecta, sino que tampoco es necesaria ya que ese separador se puede incluir como texto puro al renderizar el edificio.
+
+```java
+final String ROOF_BUILDING = "               __/\\__              " + 
+"  |    |    |  |####|  |    |    |  " + 
+"====================================" ;
+
+final String BASE_BUILDING = "     ==========================     " + 
+"   ==============================   " + 
+" ================================== ";
+
+final String SEPARATOR = " _ __ ";
+```
 
 ## Pregunta 9
 
@@ -196,4 +234,13 @@ b) Simplifica las operaciones
 
 c) Muestra cómo quedaría una iteración mejorada
 
+```java
+int twoHundredBills = change > 200 ? change : 0;
+change = change - twoHundredBills;
 
+int oneHundredBills = change > 100 ? change : 0;
+change = change - oneHundredBills;
+
+int fiftyBills = change > 50 ? change : 0;
+change = change - fiftyBills;
+```
