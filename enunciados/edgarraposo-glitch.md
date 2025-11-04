@@ -34,6 +34,14 @@ class edificio {
 
 ¿Qué observas en este código?
 
+Respuestas: Que el archivo se de nomina edificio.java lo que indica que contiene la definicion de una clase publica llamada edficio conforme ala combencion del lenguaje java (el nombre del archivo deve de coinncidir con el nombre de la clase) 
+La instrucción class edificio define una unidad estructural dentro del programa orientado a objetos.
+
+class: palabra reservada que indica que se está definiendo una clase.
+
+edificio: identificador de la clase, que representa un tipo de objeto o entidad lógica  
+
+
 ---
 
 ## Pregunta 2
@@ -54,6 +62,9 @@ while (dia <= DIAS) {
 
 ¿Qué observas en este código?
 
+Respuesta: El código implementa una estructura de control iterativa anidada que simula un ciclo temporal día–hora.
+El bucle externo recorre los días y el interno las horas de cada día.
+consumoDia se reinicia al inicio de cada ciclo diario.
 ---
 
 ## Pregunta 3
@@ -76,7 +87,17 @@ if (hayRayo && c == columnaRayo) {
 ```
 
 ¿Qué observas en este código?
+Respuestas: El código implementa una estructura condicional jerárquica (if–else if–else) que controla el estado visual de una celda en función de variables booleanas y numéricas del sistema.
 
+Se evalúan eventos en orden de prioridad como son 
+Impacto de rayo → celda = [X]
+Mantenimiento activo → celda = [#]
+Persiana abierta y luz encendida → celda = [*] (incrementa consumo)
+Persiana abierta sin luz → celda = [º]
+Estado neutro → celda = [ ]
+
+
+ es decir que es un bloque de control de flujo determinista que actualiza la interfaz visual según las condiciones operativas del entorno simulado.
 ---
 
 ## Pregunta 4
@@ -88,7 +109,10 @@ System.out.println("Dia " + dia + " - " + hora + ":00  Consumo hora: " + consumo
 ```
 
 ¿Qué observas en este código?
+Respuestas: El código ejecuta una operación de salida  que muestra en consola el estado temporal del sistema, combinando texto y variables
 
+Funcionalmente, reporta el día, la hora y el consumo energético del sistema en ese instante.
+Es una instrucción de monitoreo y trazabilidad, sin errores sintácticos, usada para auditar o depurar el comportamiento del programa.
 ---
 
 ## Pregunta 5
@@ -138,6 +162,10 @@ System.out.println(!abierta ? VENTANA_CERRADA : encendida ? VENTANA_ABIERTA_CON_
 
 ¿Qué observas en este código?
 
+Respuesta: este es el resultado que imprime el codigo
+La ventana está cerrada (abierta = false)	VENTANA_CERRADA
+La ventana está abierta y la luz está encendida	VENTANA_ABIERTA_CON_LUZ
+La ventana está abierta y la luz está apagada
 ---
 
 ## Pregunta 9
@@ -149,4 +177,5 @@ class Edificio {
 ```
 
 ¿Qué observas en este código?
+
 
