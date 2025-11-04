@@ -33,7 +33,6 @@ public class edificio {
 ```
 
 ¿Qué observas en este código?
-
 ---
 
 ## Pregunta 2
@@ -79,6 +78,7 @@ if (columna == 3) {
 
 ¿Qué observas en este código?
 
+El continuacion del ternario se encuentra em outra linha o que termina por dexar mas confuso el codigo e tambien nesse caso seria mas facil por comprender se utilizase if y else 
 ---
 
 ## Pregunta 5
@@ -95,6 +95,7 @@ for (int fila = 1; fila <= 7; fila++) {
 
 ¿Qué observas en este código?
 
+El codigo es possivel observar que el "separador" esta en snakecase pero es uno constante entonces deveria estar em upper_camel_case: SEPARADOR.
 ---
 
 ## Pregunta 6
@@ -109,6 +110,7 @@ System.out.println(iva);
 
 ¿Qué observas en este código?
 
+La logica matematica esta mal porque deberia estar ivaIntroducido/CIEN_PORCIENTO e la se la logica esta mal el input para el usario estara mal tambien
 ---
 
 ## Pregunta 7
@@ -123,6 +125,7 @@ int descuento = cantidadDeUnidades >= CANTIDAD_DE_CIEN ? TIPO_DE_DESCUENTO_DE_QU
 
 ¿Qué observas en este código?
 
+El codigo tienem uno problema com el ternario tiene 2 constantes CANTIDAD_DE_CIEN acabaria por no tener sentido devido que se tienes la cantidad de cien el rpograma funcionaria nesta parte  CANTIDAD_DE_CIEN ? TIPO_DE_DESCUENTO_DE_QUINCE e nunca havera de funcionar nesta CANTIDAD_DE_CIEN  ?TIPO_DE_DESCUENTO_DE_CINCO
 ---
 
 ## Pregunta 8
@@ -175,4 +178,4 @@ System.out.println("Precio unitario final: " + total + "$");
 
 ¿Qué observas en este código?
 
-
+En el codigo es possible observar que la linha de codigo para inicializar el precioUnitarioFinal la estrutura logica tienen "()" en una multiplicacion que no es necessario porque la multiplicacion vienem primeiro 
