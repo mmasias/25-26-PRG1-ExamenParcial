@@ -32,7 +32,7 @@ final String VENTANA_ABIERTA_LUZ_ENCENDIDA = ":[*]:";
 
 ¿Qué observas en este código?
 
-RESPUESTA: Se están declarando tres variables de tipo "String" distintas, que en este caso corresponden a los tres estados de la ventana y que además no van a verse modificadas a lo largo del código. El uso de Screaming Snake Case está justificado en este caso. Considero que no es necesaria ningún tipo de correción.
+RESPUESTA: Se están declarando tres variables de tipo "String" distintas, que en este caso corresponden a los tres estados de la ventana y que además no van a verse modificadas a lo largo del código. El uso de Screaming Snake Case está justificado en este caso. Considero que no es necesaria ningún tipo de correción al estar bien redactado.
 
 ## Pregunta 2
 
