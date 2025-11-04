@@ -160,4 +160,14 @@ for (int planta = 1; planta <= NUMERO_DE_PLANTAS; planta++) {
 
 ¿Qué observas en este código?
 
+RESPUESTA: Es un bucle dentro de otro bucle que sirve para printar ventanas con estados aleatorios (por eso hay variables declaradas dentro para que se reinicien con cada iteración). Pero las variables "abierta" y "encendida" no están bien declaradas puesto que son del tipo boolean y no se especifica. La corrección a este código sería: 
 
+```java
+for (int planta = 1; planta <= NUMERO_DE_PLANTAS; planta++) {
+    for (int ventana = 1; ventana <= NUMERO_DE_VENTANAS; ventana++) {
+
+        boolean abierta = Math.random() < PERSIANA_ABIERTA;
+        boolean encendida = Math.random() < LUZ_ENCENDIDA;
+        System.out.print(!abierta ? VENTANA_CERRADA
+                : encendida ? VENTANA_ABIERTA_LUZ_ENCENDIDA : VENTANA_ABIERTA_LUZ_APAGADA);
+```
