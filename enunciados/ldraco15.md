@@ -20,7 +20,7 @@ Nota: Responde 5 de las 10 preguntas (en función a lo indicado en el examen).
 
 ---
 
-## Pregunta 1
+## Pregunta 1---
 
 Archivo: `RetoEdificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/b0a9f229997b9d22b212e4f4df9767f93d4d9a0f/entregas/villedaAbner/src/RetoEdificio.java) (Reto 003)
 
@@ -31,10 +31,10 @@ for (int hora = 0; hora <= 24; hora++) {
 ```
 
 ¿Qué observas en este código?
-
+En principio este bloque de codigo como esta planteado esta mal, si bien tenemos la variable hora, la variable dia no se encuentra por ningun lado, lo cual haria que el codigo direcatamente no funcione, ahora bien si establecemos la variable dia antes del for por ejemplo int dia=1, entonces ahora el ciclo for ahora si imprime el dia que sera siempre 1, y la hora que sera el momento en el que ciclo for vaya pasando el numero hasta llegar a 24, ahora bien como en el codigo original este ciclo for esta dentro de otro ciclo for que ahi si se toma en cuenta la variable dia, el codigo estaria trabajando primero en el dia 1 imprimiendo sus 24 horas, luego el dia 2 con sus 24 horas, y asi suseccivamente hasta que el ciclo for se detenga
 ---
 
-## Pregunta 2
+## Pregunta 2---
 
 Archivo: `RetoEdificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/b0a9f229997b9d22b212e4f4df9767f93d4d9a0f/entregas/villedaAbner/src/RetoEdificio.java) (Reto 003)
 
@@ -48,10 +48,11 @@ for (int columna = 1; columna <= 8; columna++) {
 ```
 
 ¿Qué observas en este código?
+Hay un error en el codigo original, La linea de codigo "final int PLANTAS = 8" es un grave error ya que la variable no se utiliza en cualquier momento, arruina la vision del codigo, por lo tanto hay que quitarla
 
 ---
 
-## Pregunta 3
+## Pregunta 3---
 
 Archivo: `RetoEdificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/b0a9f229997b9d22b212e4f4df9767f93d4d9a0f/entregas/villedaAbner/src/RetoEdificio.java) (Reto 003)
 
@@ -65,11 +66,13 @@ if (!abierta) {
 }
 ```
 
+
 ¿Qué observas en este código?
+En el siguiente codigo se puede observar una serie de if y elses, sobre una variable de tipo boolean llamada abierta, eso hara que cuando se ejecute el codigo, si la variable de tipo boolean es falsa entonces esta imprime la variable "VENTANA_CERRADA", si no entonces tendria que cumplir otra condicion que es si el boolean encendida es verdadera entonces imprimira entonces la variable "LUZ_ECENDIDA", entonces si encendida es falsa entonces imprimira la variable "LUZ_APAGADA", ahora bien, si bien esto es posible hacerlo el codigo se puede simplificar para ocupar menos lineas de codigo con un ternario, cambiaria algo como un if comprobando si el boolean de abierta entonces imprima la ventana abierta, luego para ahorrarse el else if entonces solo pondremos el y tirarmos la linea "System.out.print(encendida ? LUZ_ENCENDIDA : LUZ_APAGADA);" asi nos ahorramos el poner el else if, y el cosigo se ve mas limpio
 
 ---
 
-## Pregunta 4
+## Pregunta 4--
 
 Archivo: `RetoEdificio.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/b0a9f229997b9d22b212e4f4df9767f93d4d9a0f/entregas/villedaAbner/src/RetoEdificio.java) (Reto 003)
 
@@ -81,6 +84,7 @@ final String LUZ_ENCENDIDA = ":[*]:";
 ```
 
 ¿Qué observas en este código?
+Un grave error el cual es crear una variable final y no usarla en todo el codigo, en este caso final String VENTANA, la solucion es borrar la variable para que el codigo sea mas limpio
 
 ---
 
@@ -158,7 +162,7 @@ for (int columna = 1; columna <= 8; columna++) {
 
 ---
 
-## Pregunta 10
+## Pregunta 10--
 
 Archivo: `PeleaHeroe.java` — [Ver archivo](https://github.com/mmasias/25-26-PRG1/blob/095eeb1c6244261603f2a723b156679436a4a41b/entregas/villedaAbner/src/PeleaHeroe.java) (Reto 002)
 
@@ -177,5 +181,6 @@ do {
 ```
 
 ¿Qué observas en este código?
+El codigo estaria bien escrito, solo hay un pequeño error donde dice batalla terminada, seria anular ese comando de "\n" ya que no aporta nada este o no este el codigo seguira igual, ademas de ponerle parentesis a la parte de vidaGuerrero para ser un poco mas ordenado
 
 
