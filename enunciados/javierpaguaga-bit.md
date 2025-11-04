@@ -33,6 +33,17 @@ for(int hora=0;hora<=24;hora++) {
 
 ¿Qué observas en este código?
 
+Se declara que la variable "hora" con un valor de 0 y que mientras hora sea menor o igual a 24, añadir 1 al valor de "hora" y ejecutar un bloque de codigo, que incluye imprimir el dia y hora segun el tiempo, con la idea de que el codigo se repitiera 24 veces para cada hora del dia, pero el codigo tiene un error, pues de la forma que esta escrito se repetiria 25 veces, pues no esta considerando que 0:00 y 24:00 se refieren al la misma hora en el reloj, por ello la forma correcto de tenerlo seria:
+
+```java
+for(int hora=0;hora<=23;hora++) {
+    // ...
+    System.out.println("Día " + dia + ", Hora " + hora + ":00h");
+}
+```
+
+De esta forma, se tendran las 24 horas del dia de forma correcta, repitiendo el bloque de codigo para cada hora del dia.
+
 ---
 
 ## Pregunta 2
@@ -45,6 +56,8 @@ final double PROBABILIDAD_LUZ_Encendido = 0.6;
 ```
 
 ¿Qué observas en este código?
+
+Se declara un final string que es ":[o]:", y tambien un final double "0.6" que representa una probabilidad de 60%, el cual sera para mirar si la luz esta encendido, con la idea que si la ventana esta abierta, el 40% del tiempo se imprimi ":[o]:", ya que ":[o]:" representa cuando la ventana esta abierta y la luz esta apagado y por ello, cuando la luz no esta encendida pues la probabilidad de que la luz este encendida ha fallado.
 
 ---
 
@@ -59,6 +72,15 @@ Comsumo = Comsumo + (encendida ? 1 : 0);
 ```
 
 ¿Qué observas en este código?
+
+Se declara la variable Consumo que equivale a 0, y se declara que cuando la variable encendida sea verdadero, se añade 1 al valor de Consumo, representado que cada encendida tiene un consumo de 1, ahora la variable Consumo esta mal escrito pues comienza en mayuscula y no minuscula, tambien se pudiera mejorar el codigo haciendo que la variable "encendida" sea "luzEncendida" y escribiendo en que cantida esta siendo de consumo:
+
+```java
+int consumoElectricoEnKJs = 0;
+// ...
+consumoElectricoEnKJs = consumoElectricoEnKJs + (luzEncendida ? 1 : 0);
+```
+De esta forma, se tiene mas claro que es el consumo electrico cuando la luz esta encendido y cuanta electricidad nos estamos refiriendo que consume.
 
 ---
 
@@ -91,6 +113,13 @@ System.out.println("Media de consumo semanal: " + (comsumaSemanal /7));
 
 ¿Qué observas en este código?
 
+Se declara la variable "consumaSemanal" y que tal variable equivale a la suma de "D1" ,"D2" ,"D3" ,"D4" ,"D5" ,"D6" ,y "D7". Luego se imprime la "Media de consumo semanal" y el valor calculado de la variable "consumaSemanal" dividido por 7, haciendo una media segun los valores de los Dias "D1-D7", con el proposito de encontrar el consumo diario de electricidad segun se consumio en la semana. Ahora se pudiera hacer mejoras del codigo cambiado los "D1-D7" al dia que sean, y cambiar "comsumaSemanal" por "comsumaElectricoSemanalEnKJs".
+
+```java
+int comsumaElectricoSemanalEnKJs = (lunes + martes + miercoles + jueves + viernes + sabado + domingo);
+System.out.println("El Consumo electrico diario en Kilojoules deberia ser: " + (comsumaScomsumaElectricoSemanalEnKJsemanal /7));
+```
+
 ---
 
 ## Pregunta 6
@@ -103,6 +132,8 @@ int Comsumo = 0;
 ```
 
 ¿Qué observas en este código?
+
+Se declaran unas variables "D1, D2, D3, D4, D5, D6, D7" todas equivaliendo a 0 y cuales seran un valor para cada dia de la semana y luego se declara la variable "Consumo", la cual esta mal escrita y deberia ser "consumo". 
 
 ---
 
