@@ -64,6 +64,10 @@ if (!rayoCaido && Math.random() < PROB_RAYO) {
 
 ¿Qué observas en este código?
 
+Este fragmento de código trata sobre la probabilidad de que caiga un rayo o se realice un mantenimiento, y en él hay presente un error, este es el uso de la constante "PROB_RAYO" y "PROB_MANTENIMIENTO".
+Este error se debe a que en clase se dijo que las constantes de probabilidad no se nombrasen con la abreviatura "PROB" sino que se utilizase la palabra completa.
+La correción sugerida sería cambiar las constantes "PROB_MANTENIMIENTO" y "PROB_RAYO" por "PROBABILIDAD_MANTENIMIENTO" y "PROBABILIDAD_RAYO".
+
 ---
 
 ## Pregunta 4
@@ -83,6 +87,10 @@ for (int i = 6; i >= 0; i--) {
 
 ¿Qué observas en este código?
 
+El fragmento del código trata sobre la impresión de las plantas del edificio y sus habitaciones.
+Tiene un error que se ha comentado varias veces en clase: el uso del número fijo 6 en el bucle. Esto no es correcto porque el número de plantas está guardado en la constante PLANTAS, y si ese valor cambia, el código dejaría de funcionar bien.
+La corrección propuesta es usar PLANTAS - 1 en lugar de 6, para que el código se adapte automáticamente al número de plantas definido.
+
 ---
 
 ## Pregunta 5
@@ -96,6 +104,9 @@ System.out.println("Media de consumo semanal: " + media);
 ```
 
 ¿Qué observas en este código?
+
+El fragmento del código trata sobre el consumo diario y semanal. Cuenta con un error el cual ha sido reiterado en clase numerosas veces, este error es el cometario "// ...", ya que se dejo claro en clase que no se debían utilizar comentarios en ningun contexto, con la intención de crear el menor número de líneas posibles.
+La corrección propuesta es sencillamente eliminar ese comentario y conservar el resto del fragmento.
 
 ---
 
@@ -127,6 +138,16 @@ System.out.println("[ ] - [º] - [*] - [X] -[#]");
 ```
 
 ¿Qué observas en este código?
+
+Este fragmento sobre el tipo de indicadores que pueden suceder no cuenta con ningún error; sin embargo, se podría mejorar su legibilidad en las 2 últimas líneas para hacer que el usuario entienda qué se quiere indicar.
+La correción propuesta sería:
+System.out.println("Simulación del hotel en la esquina de Agonía con Mortificación");
+System.out.println("-------------------------------------------------------------");
+System.out.println("Ventana cerrada  -  [ ]");
+System.out.println("Luz apagada      -  [º]");
+System.out.println("Luz encendida    -  [*]");
+System.out.println("Avería           -  [X]");
+System.out.println("Mantenimiento    -  [#]");
 
 ---
 
@@ -174,4 +195,8 @@ for (int j = 0; j < HABITACIONES; j++) {
 
 ¿Qué observas en este código?
 
-
+Este fragmento trata sobre la realización de mantenimiento debido a averias.
+El error está en el orden de las condiciones dentro del bloque if.
+Primero se comprueba si la planta está en mantenimiento (i == plantaMantenimiento), y solo después si hay una columna averiada (j == columnaAveriada).
+Esto provoca que, si una planta está en mantenimiento y además en esa misma columna hay una avería, solo se marque el mantenimiento y la avería no se muestre.
+El código tapa la avería cuando coincide con una planta en mantenimiento, porque la primera condición se cumple antes y el resto del bloque ya no se ejecuta.
