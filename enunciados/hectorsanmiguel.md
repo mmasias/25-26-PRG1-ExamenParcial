@@ -138,6 +138,7 @@ RESPUESTA: Está mal declarado el nombre de la variable puesto que no se explica
 ```java
 final double PROBABILIDAD_DE_ESTAR_PERSIANA_ABIERTA = 0.7;
 final double PROBABILIDAD_DE_ESTAR_LUZ_ENCENDIDA = 0.6;
+```
 
 ## Pregunta 8
 
