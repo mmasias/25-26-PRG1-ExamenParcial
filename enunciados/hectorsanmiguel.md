@@ -32,7 +32,7 @@ final String VENTANA_ABIERTA_LUZ_ENCENDIDA = ":[*]:";
 
 ¿Qué observas en este código?
 
----
+RESPUESTA: Se están declarando tres variables de tipo "String" distintas, que en este caso corresponden a los tres estados de la ventana y que además no van a verse modificadas a lo largo del código. El uso de Screaming Snake Case está justificado en este caso. Considero que no es necesaria ningún tipo de correción.
 
 ## Pregunta 2
 
@@ -73,7 +73,7 @@ for (int dia = 1; dia <= 7; dia++) {
 
 ¿Qué observas en este código?
 
----
+RESPUESTA: Es un bucle contenido dentro de otro, en el que hasta que no finalice el interior no pasa a la siguiente iteración del exterior. Es decir, en el día 1 recorre desde la hora 0 hasta la 23 y después pasa al día 2 y hace lo mismo. Después de cada iteración de la hora, se printa un texto indicando qué hora y qué día es. Ejemplo: estamos a día 3 (tercera iteración del bucle exterior) a la hora 14 (decimoquinta iteración del bucle interior) por lo que se printaría "Son las 14:00 del día 3". Creo que el código es autoexplicativo y que está bien redactado.
 
 ## Pregunta 4
 
