@@ -32,6 +32,7 @@ double precioFinal = precioTotalAntesDescuento - importeRebaja;
 ```
 
 ¿Qué observas en este código?
+Se calcula el precio con IVA de un producto segun su precio y al porcentaje IVA,luego se obtiene el precio total multiplicando el precio con IVA por la cantidad de articulos, despues se calcula el importe del descuento aplicando el porcentaje de rebaja del total y finalmente se obtiene el precio final
 
 ---
 
@@ -62,6 +63,8 @@ int Cambio = DineroUtilizado - DineroAPagar;
 
 ¿Qué observas en este código?
 
+En este código vemos como los (final) declaran valores fijos que representan el valor de distintos billetes que son de 100 y de 50.
+En int Cambio = DineroUtilizado - DineroAPagar; podemos ver como calcula el cambio restando el dinero que se utilizó para pagar, menos el dinero que se debe pagar.
 ---
 
 ## Pregunta 4
@@ -132,6 +135,12 @@ final int Moneda_1= 1;
 
 ¿Qué observas en este código?
 
+En este codigo vemos como se declaran varias constantes de tipo int que representan distintas cantidades de dinero vemos como hay billetes de 100, 50, 20, 10, 5 y también vemos que hay monedas de 1 y 2.
+al haber declarado las constantes, ya se tendria una base para hacer un codigo de conversor de dinero o de devolución de cambio.
+No es un error esta correcto
+
+
+
 ---
 
 ## Pregunta 8
@@ -146,6 +155,8 @@ int DineroUtilizado = scanner.nextInt();
 ```
 
 ¿Qué observas en este código?
+
+En este código vemos como se le hacen 2 preguntas al usuario para ello utiliza System.out.print("¿?"), luego usa Scanner para leer los dos valores numéricos que la persona ha enviado, si se mostrará el codigo completo veriamos probablemente como los 2 numeros que el usuario ha escrito los emplea para hacer calcular un pago o validar el pago.
 
 ---
 
@@ -185,4 +196,6 @@ segundos = segundos % HORAS_EN_SEGUNDOS;
 ```
 
 ¿Qué observas en este código?
+
+El código es parte de un proceso de conversion de de segundos en dias y horas para ello, divide una cantidad de segundos para convertirlo en una cantidad de dias y horas, lo primero que hace es calcular cuantos dias completos caben en la cantidad de segundos, luego actualiza el valor de segundos con el resto que quedó despues de extraer los dias y despues hace lo mismo para obtener las horas completas.
 
